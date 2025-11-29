@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS/HTML Example</title>
+    <!-- Link to an external JavaScript file -->
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript and HTML Interaction</h1>
+
+    <!-- Button to trigger an internal JavaScript function -->
+    <button onclick="showAlert()">Click for an Alert</button>
+
+    <!-- Button to trigger a function from the external JavaScript file -->
+    <button id="changeTextButton">Change Text</button>
+
+    <p id="message">This text will be changed by external JavaScript.</p>
+
+    <!-- Internal JavaScript block -->
+    <script>
+        function showAlert() {
+            alert("Hello from internal JavaScript!");
+        }
+    </script>
+</body>
+</html>
